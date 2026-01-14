@@ -1,0 +1,21 @@
+server:
+  port: 8002
+spring:
+  ai:
+    mcp:
+      client:
+        toolcallback:
+          enabled: true
+        name: mcp-client
+        sse:
+          connections:
+            server1:
+              url: http://localhost:8000
+              sse-endpoint: /sse
+    openai:
+      base-url: https://dashscope.aliyuncs.com/compatible-mode
+      api-key: xxx
+      chat:
+        options:
+          model: qwen-plus-character
+

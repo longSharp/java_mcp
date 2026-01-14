@@ -1,0 +1,8 @@
+server:
+  port: 8000
+spring:
+  ai:
+    mcp:
+      server:
+        name: mcp-server
+        sse-message-endpoint: /sse
